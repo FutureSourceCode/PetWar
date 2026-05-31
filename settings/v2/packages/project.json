@@ -1,0 +1,21 @@
+{
+  "__version__": "1.0.6",
+  "physics": {
+    "collisionGroups": [
+      {
+        "index": 1,
+        "name": "ATTACK"
+      },
+      {
+        "index": 2,
+        "name": "ATTACLF"
+      }
+    ],
+    "collisionMatrix": {
+      "0": 7,
+      "1": 3,
+      "2": 5
+    }
+  },
+  "custom_joint_texture_layouts": []
+}
